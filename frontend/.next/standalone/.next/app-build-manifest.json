@@ -1,0 +1,58 @@
+{
+  "pages": {
+    "/_not-found": [
+      "static/chunks/webpack-9b98fa9a22b043b6.js",
+      "static/chunks/fd9d1056-0e269e39843967ad.js",
+      "static/chunks/69-98b9f170ff970440.js",
+      "static/chunks/main-app-b665045ad31e7410.js",
+      "static/chunks/app/_not-found-a5af49c0ea0c9227.js"
+    ],
+    "/layout": [
+      "static/chunks/webpack-9b98fa9a22b043b6.js",
+      "static/chunks/fd9d1056-0e269e39843967ad.js",
+      "static/chunks/69-98b9f170ff970440.js",
+      "static/chunks/main-app-b665045ad31e7410.js",
+      "static/css/cc75daa34a9f9be9.css",
+      "static/chunks/app/layout-7aeb2e2f7e114307.js"
+    ],
+    "/agent/page": [
+      "static/chunks/webpack-9b98fa9a22b043b6.js",
+      "static/chunks/fd9d1056-0e269e39843967ad.js",
+      "static/chunks/69-98b9f170ff970440.js",
+      "static/chunks/main-app-b665045ad31e7410.js",
+      "static/chunks/app/agent/page-0516cf620d0ef853.js"
+    ],
+    "/page": [
+      "static/chunks/webpack-9b98fa9a22b043b6.js",
+      "static/chunks/fd9d1056-0e269e39843967ad.js",
+      "static/chunks/69-98b9f170ff970440.js",
+      "static/chunks/main-app-b665045ad31e7410.js",
+      "static/chunks/250-b52d296ccf644e4f.js",
+      "static/chunks/app/page-06f2c443f9f6de2e.js"
+    ],
+    "/dashboard/page": [
+      "static/chunks/webpack-9b98fa9a22b043b6.js",
+      "static/chunks/fd9d1056-0e269e39843967ad.js",
+      "static/chunks/69-98b9f170ff970440.js",
+      "static/chunks/main-app-b665045ad31e7410.js",
+      "static/chunks/280-f301daf264bb3a2b.js",
+      "static/chunks/app/dashboard/page-a09f1e4e2eeadc59.js"
+    ],
+    "/jobs/page": [
+      "static/chunks/webpack-9b98fa9a22b043b6.js",
+      "static/chunks/fd9d1056-0e269e39843967ad.js",
+      "static/chunks/69-98b9f170ff970440.js",
+      "static/chunks/main-app-b665045ad31e7410.js",
+      "static/chunks/250-b52d296ccf644e4f.js",
+      "static/chunks/app/jobs/page-8e2cd9e773897340.js"
+    ],
+    "/jobs/[id]/page": [
+      "static/chunks/webpack-9b98fa9a22b043b6.js",
+      "static/chunks/fd9d1056-0e269e39843967ad.js",
+      "static/chunks/69-98b9f170ff970440.js",
+      "static/chunks/main-app-b665045ad31e7410.js",
+      "static/chunks/250-b52d296ccf644e4f.js",
+      "static/chunks/app/jobs/[id]/page-651cb02c5e47dd16.js"
+    ]
+  }
+}
